@@ -1,0 +1,1 @@
+-keepclassmembers class com.madii.app.data.user.UserDto { *; }

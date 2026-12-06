@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Madii</string>
+    <string name="shortcut_compose">New post</string>
+    <string name="shortcut_compose_long">Create a new post</string>
+    <string name="channel_social">Activity</string>
+    <string name="channel_social_desc">Likes, comments, follows and messages</string>
+</resources>

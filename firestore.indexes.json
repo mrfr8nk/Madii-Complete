@@ -1,0 +1,11 @@
+{
+  "indexes": [
+    { "collectionGroup": "posts", "queryScope": "COLLECTION",
+      "fields": [ { "fieldPath": "isPrivate", "order": "ASCENDING" }, { "fieldPath": "createdAt", "order": "DESCENDING" } ] },
+    { "collectionGroup": "posts", "queryScope": "COLLECTION",
+      "fields": [ { "fieldPath": "isPrivate", "order": "ASCENDING" }, { "fieldPath": "likeCount", "order": "DESCENDING" } ] },
+    { "collectionGroup": "posts", "queryScope": "COLLECTION",
+      "fields": [ { "fieldPath": "ownerId", "order": "ASCENDING" }, { "fieldPath": "createdAt", "order": "DESCENDING" } ] }
+  ],
+  "fieldOverrides": []
+}

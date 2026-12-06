@@ -1,0 +1,10 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="compose" android:enabled="true"
+        android:icon="@drawable/ic_shortcut_compose"
+        android:shortcutShortLabel="@string/shortcut_compose"
+        android:shortcutLongLabel="@string/shortcut_compose_long">
+        <intent android:action="com.madii.app.COMPOSE"
+            android:targetPackage="com.madii.app"
+            android:targetClass="com.madii.app.MainActivity" />
+    </shortcut>
+</shortcuts>
